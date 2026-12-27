@@ -1,0 +1,2 @@
+observations: walk shop clean
+hidden states: sunny rainy rainy
